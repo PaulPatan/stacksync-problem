@@ -8,7 +8,6 @@ REGION=${REGION:-"us-central1"}
 IMAGE_NAME="gcr.io/${PROJECT_ID}/${SERVICE_NAME}"
 
 echo "Deploying Python Executor to Google Cloud Run"
-echo "============================================="
 echo "Project ID: ${PROJECT_ID}"
 echo "Service Name: ${SERVICE_NAME}"
 echo "Region: ${REGION}"
@@ -45,7 +44,6 @@ gcloud run deploy ${SERVICE_NAME} \
 
 echo ""
 echo "Deployment complete!"
-echo "==================="
 SERVICE_URL=$(gcloud run services describe ${SERVICE_NAME} \
     --platform managed \
     --region ${REGION} \
